@@ -1,0 +1,25 @@
+.admin{background:#f5f7f9;font-size:1rem}.admin .top{border-bottom:1px solid var(--line);padding-block:.9rem}
+.admin nav{gap:.3rem;flex-wrap:wrap}.admin nav a{padding:.5rem .8rem;border-radius:5px}.admin nav a[aria-current]{background:var(--blue);color:#fff}
+.strip .link{color:#fff;padding:0}
+main{padding-block:1.8rem 4rem}main:focus-visible{outline:0}.admin h1{font-size:1.8rem}.admin h2{font-size:1.2rem;margin-bottom:.7rem}
+.panel{background:#fff;border:1px solid var(--line);padding:1.2rem;margin-top:1.2rem}
+.head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}.head h1{margin-right:auto}
+.sbtn{border:1px solid #8c9aa7;border-radius:5px;background:#fff;color:var(--ink);font:500 .95rem/1.2 var(--face);padding:.55rem .85rem;cursor:pointer}.sbtn:hover{background:var(--pale)}.sbtn.main,.sbtn[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.calday{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:1.2rem;align-items:start}
+.month{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.month b{font-size:.85rem;text-align:center;color:var(--soft);padding-bottom:.2rem}
+.month button{min-height:4rem;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:4px;background:#fff;font:500 .95rem var(--face);color:var(--ink);padding:.4rem;cursor:pointer}.month button:hover{border-color:var(--blue)}
+.month button.closed{background:#eef1f4;color:var(--soft)}.month button.today{border:2px solid var(--blue)}.month button[aria-pressed=true]{background:var(--blue);color:#fff}
+.month small{font-size:.82rem;font-weight:400}
+.appt{display:grid;grid-template-columns:5rem 1fr;gap:.2rem .8rem;padding:.9rem 0;border-top:1px solid var(--line)}.appt.off .what{color:var(--soft);text-decoration:line-through}.appt .new{white-space:nowrap;background:#fff1b8;padding:.1rem .4rem;border-radius:3px;font-size:.85rem;font-weight:600}
+.appt p{overflow-wrap:anywhere}.appt .note{background:var(--pale);padding:.3rem .6rem;margin-top:.3rem;font-size:.95rem}.appt .row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem;align-items:end}.appt .row label{font-size:.9rem;width:6rem}.appt .row input{padding:.45rem .6rem;margin-top:.1rem}
+.muted{color:var(--soft)}.scroll{overflow-x:auto}
+.admin table{font-size:.98rem}.admin th,.admin td{text-align:left;padding:.65rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}.admin th{font-weight:600}.num{text-align:right!important}
+.week td,.week th{border:1px solid var(--line);min-width:8.5rem}.week th:first-child{min-width:5rem}.week td div{border-left:0;background:#dfeaf4;padding:.3rem .45rem;border-radius:3px;font-size:.9rem;line-height:1.35}.week td div+div{margin-top:.3rem;}.week td div.g1{background:#e6efe0}.week .closed{background:#eef1f4}
+.key span{display:inline-block;padding:.1rem .5rem;border-radius:3px;margin-right:.4rem}.key .g0{background:#dfeaf4}.key .g1{background:#e6efe0}
+.sums{display:flex;flex-wrap:wrap;margin-top:1.2rem;background:#fff;border:1px solid var(--line)}.sums div{flex:1 1 9rem;padding:1rem 1.2rem}.sums b{display:block;font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums}
+.bar{height:1.1rem;background:var(--blue);min-width:2px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.8rem;align-items:end}.admin input:not([type=checkbox]),.admin select,.admin textarea{font-size:1rem;padding:.55rem .7rem}
+.prices-ed input:not([type=checkbox]){width:6.5rem}.prices-ed input.nm{width:12rem}
+input[type=checkbox]{width:1.2rem;height:1.2rem}
+#toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:5px;max-width:90vw}#toast:empty{display:none}
+@media(max-width:820px){.admin .top{flex-direction:column;align-items:flex-start}.admin .top nav a:not(.tel){display:block}.admin nav{gap:.1rem;margin-left:-.7rem}.admin nav a{padding:.45rem .7rem}.calday{grid-template-columns:minmax(0,1fr)}.month button{min-height:3.2rem;padding:.25rem .3rem}.month small{font-size:.78rem}.month .w{display:none}.scroll table{white-space:nowrap}.prices-ed input:not([type=checkbox]){width:4.4rem}.prices-ed input.nm{width:9rem}.panel{padding:1rem}}

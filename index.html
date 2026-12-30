@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cypress & Suds Pet Grooming (demo site)</title>
+<meta name="description" content="Demo of a pet grooming website with online booking, by Whoadie Digital.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<p class="strip">Demo by Whoadie Digital. Made-up shop, stock photos. <a href="admin.html">See the groomer's side</a></p>
+
+<header class="top wrap">
+  <a class="brand" href="#main">Cypress &amp; Suds<span>Pet Grooming</span></a>
+  <nav aria-label="Main"><a href="#prices">Prices</a><a href="#visit">Hours</a><a class="tel" href="tel:+13185550142">(318) 555-0142</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Dog grooming in Shreveport</h1>
+      <p>Baths, haircuts and nail trims for small, medium and large dogs. Book online any time, or call the shop Tuesday through Saturday.</p>
+      <p class="acts"><a class="btn" href="#book">Book an appointment</a> <a href="#prices">See prices</a></p>
+    </div>
+    <img src="assets/photos/bath.jpg" width="1100" height="1650" alt="A bulldog sitting in a soapy tub while a groomer rinses its back">
+  </section>
+
+  <section class="strip-photos wrap" aria-label="Photos">
+    <img style="--r:.667" src="assets/photos/bichon.jpg" alt="Freshly trimmed white Bichon in a blue collar and tie">
+    <img style="--r:1.333" src="assets/photos/corgi.jpg" alt="Young corgi sitting on a grooming table">
+    <img style="--r:1.5" src="assets/photos/towel.jpg" alt="Pomeranian wrapped in a pink towel being combed">
+    <img style="--r:.667" src="assets/photos/bandana.jpg" alt="Small tan and white dog in a green bandana">
+  </section>
+
+  <section id="prices" class="prices wrap">
+    <div>
+      <h2>Prices</h2>
+      <p>Your dog's size sets the price. If the coat is badly matted it can cost more, and we'll call you before we start.</p>
+      <table>
+        <thead><tr><th scope="col">Service</th><th scope="col">Small<span>under 25&nbsp;lb</span></th><th scope="col">Medium<span>25&#8211;60&nbsp;lb</span></th><th scope="col">Large<span>over 60&nbsp;lb</span></th></tr></thead>
+        <tbody id="price-rows"></tbody>
+      </table>
+    </div>
+    <img src="assets/photos/scissors.jpg" loading="lazy" width="1100" height="734" alt="Groomer trimming a white poodle's face with scissors">
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap">
+      <h2>Book an appointment</h2>
+      <noscript><p>Online booking needs JavaScript. Please call (318) 555-0142.</p></noscript>
+      <form id="form" novalidate>
+        <div class="cols">
+          <div>
+            <fieldset><legend>Dog's size</legend><div class="opts" id="sizes"></div></fieldset>
+            <fieldset><legend>Service</legend><div class="opts stack" id="svcs"></div></fieldset>
+          </div>
+          <div>
+            <fieldset><legend>Day</legend><div class="opts mid" id="days"></div></fieldset>
+            <fieldset><legend>Drop-off time</legend><div class="opts mid" id="times"></div></fieldset>
+          </div>
+        </div>
+        <div class="who">
+          <label>Your name<input name="owner" autocomplete="name" maxlength="60"><span class="err" id="e-owner"></span></label>
+          <label>Mobile number<input name="phone" type="tel" autocomplete="tel" maxlength="20"><span class="err" id="e-phone"></span></label>
+          <label>Dog's name<input name="dog" autocomplete="off" maxlength="30"><span class="err" id="e-dog"></span></label>
+        </div>
+        <div class="done-row"><p id="summary" aria-live="polite"></p><button class="btn" type="submit">Confirm booking</button></div>
+        <p class="fine">Demo only. What you type stays in this browser and no text is sent.</p>
+      </form>
+      <div id="result" class="result" hidden>
+        <h3 id="result-title" tabindex="-1"></h3>
+        <p id="with"></p>
+        <div class="cols">
+          <div><h4>Text sent right away</h4><p class="sms" id="msg1"></p></div>
+          <div><h4>Text sent the day before</h4><p class="sms" id="msg2"></p></div>
+        </div>
+        <p class="acts"><a class="btn" id="see-admin" href="admin.html">See it on the groomer's calendar</a> <button class="link" type="button" id="again">Make another booking</button></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit wrap">
+    <div><h2>First visit</h2><p>Bring proof of a current rabies shot. A short walk before drop-off helps. Let us know about sore spots, allergies, or anything that makes your dog nervous. We'll text you when they're ready to go home.</p></div>
+    <div><h2>Hours</h2><dl><dt>Tuesday to Friday</dt><dd>8 AM to 5 PM</dd><dt>Saturday</dt><dd>8 AM to 1 PM</dd><dt>Sunday and Monday</dt><dd>Closed</dd></dl></div>
+    <div><h2>Find us</h2><address>123 Sample Street<br>Shreveport, Louisiana<br><a href="tel:+13185550142">(318) 555-0142</a></address></div>
+  </section>
+</main>
+<footer><div class="wrap"><p>Cypress &amp; Suds is not a real business.</p><p>Website by Whoadie Digital</p></div></footer>
+<script src="store.js"></script><script src="booking.js"></script>
+</body>
+</html>

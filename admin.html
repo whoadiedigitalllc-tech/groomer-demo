@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shop admin (demo)</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin">
+<p class="strip">Demo with made-up customers. A real shop's admin is behind a password. <button class="link" id="reset" type="button">Reset demo</button></p>
+<header class="top wrap">
+  <a class="brand" href="#calendar">Cypress &amp; Suds<span>Shop admin</span></a>
+  <nav id="tabs" aria-label="Admin"><a href="#calendar">Calendar</a><a href="#week">Week</a><a href="#dashboard">Dashboard</a><a href="#clients">Clients</a><a href="#prices">Price book</a><a href="index.html">View site</a></nav>
+</header>
+<main id="view" class="wrap" tabindex="-1"></main>
+<p id="toast" role="status"></p>
+<script src="store.js"></script><script src="admin.js"></script>
+</body>
+</html>
